@@ -2,7 +2,7 @@
 
    **Frontend Developer | HTML • CSS • C++ • JavaScript**
 
-   🎓 B-Tech in , Artificial Intelligence and Machine Learning (2028)
+   🎓 B-Tech in Artificial Intelligence and Machine Learning (2028)
    💼 Intern @ Python Internship with Elewayte
    📍 Kolkata, West Bengal
 
