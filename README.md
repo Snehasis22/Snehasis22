@@ -2,8 +2,8 @@
 
    **Frontend Developer | HTML • CSS • C++ • JavaScript**
 
-   🎓 Diploma in Computer Science, Brainware University (2026)
-   💼 Intern @ WebGuru Infosystems
+   🎓 B-Tech in Computer Science, Artificial Intelligence and Machine Learning (2028)
+   💼 Intern @ Python Internship with Elewayte
    📍 Kolkata, West Bengal
 
    ## 🚀 Projects
